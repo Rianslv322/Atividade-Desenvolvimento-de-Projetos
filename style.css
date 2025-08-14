@@ -1,0 +1,145 @@
+/* Reset e configurações básicas */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #555353;
+    line-height: 1.6;
+    padding: 0;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #3f3c3c;
+    color: #ffffff;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.menu-navegacao ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 15px;
+}
+
+.menu-navegacao a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color .3s ease;
+}
+
+.menu-navegacao a:hover {
+    background-color: rgba(255, 255, 255, .15);
+}
+
+/* Seções principais */
+section {
+    max-width: 900px;
+    background-color: #ffffff;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .05);
+}
+
+section h2 {
+    color: #1a2229;
+    font-size: 1.8em;
+    margin-bottom: 15px;
+}
+
+section p,
+section li {
+    font-size: 1em;
+    margin-bottom: 10px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+/* Formulário */
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 6px 0 20px 0;
+    border: 1px solid #474646;
+    border-radius: 4px;
+}
+
+form button {
+    background-color: #353535;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color .3s;
+}
+
+form button:hover {
+    background-color: #003366;
+}
+
+/* Rodapé */
+footer {
+    background-color: #e0e0e0;
+    text-align: center;
+    padding: 20px;
+    font-size: .9em;
+    color: #555;
+    margin-top: 50px;
+}
+
+.euzinho{
+
+    height: 200px;
+
+}
+
+.contato{
+
+    /* margin-left: 350px; */
+    margin-top: 30px;
+    text-align: center;
+    background-color: #0cb15f;
+    height: 30px;
+    width: 200px;
+    padding-top: 3px;
+    border-radius: 10px;
+    margin: 0 auto;
+    transform: scale(100%);
+    transition: transform 0.8s ease;
+
+}
+
+
+.botao{
+
+text-decoration: none;
+color: rgb(255, 255, 255);
+
+}
+.contato:hover{
+background-color: #838383;
+transform: scale(110%);
+transition: transform 0.8s ease;
+}
